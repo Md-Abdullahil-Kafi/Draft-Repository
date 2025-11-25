@@ -22,7 +22,8 @@ function App() {
           count is {count}
         </button>
         <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
+          Hello World..  I am abdullahil Kafi .  I am learning Web Development from Programming hero Community.  So that i am very confident to my eork. 
+          
         </p>
       </div>
       <p className="read-the-docs">
